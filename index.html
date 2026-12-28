@@ -987,5 +987,269 @@ function masalKapat8() {
 }
     </script>
 
+<section id="masal-analizi" class="masal-analizi">
+    <div class="analiz-baslik">
+        <span>MASAL ORMANI'NIN GİZLİ DÜNYASI</span>
+        <h2>Masalların Kelime Dünyası</h2>
+        <p>
+            Sekiz masalın içinde saklı kelimeleri keşfet.
+            Her kelime, masalların büyülü dünyasından bir iz taşıyor.
+        </p>
+    </div>
+
+    <div class="analiz-kartlari">
+        <div class="analiz-kart">
+            <h3>Kelimelerin İzinde</h3>
+            <p>Masallarda en sık kullanılan 20 kelime</p>
+            <img src="kelime-grafigi.png" alt="En sık kullanılan kelimeler grafiği">
+        </div>
+
+        <div class="analiz-kart">
+            <h3>Masalların Karşılaştırması</h3>
+            <p>Masalların kelime sayıları ve çeşitliliği</p>
+            <img src="masal-karsilastirma.png" alt="Masalların kelime sayısı karşılaştırması">
+        </div>
+
+        <div class="analiz-kart kelime-bulutu-kart">
+            <h3>Kelimelerin Büyülü Dünyası</h3>
+            <p>Masallarda öne çıkan kelimelerin görsel haritası</p>
+            <img src="kelime-bulutu.png" alt="Masalların kelime bulutu">
+        </div>
+    </div>
+
+    <div class="analiz-sonuc">
+        <h3>Masallar Bize Ne Anlatıyor?</h3>
+        <p>
+            İncelenen sekiz masalda en sık kullanılan kelime 24 kez
+            geçen "kız" kelimesidir. Masalların uzunlukları ve kelime
+            çeşitlilikleri birbirinden farklıdır. Bu sonuçlar,
+            her masalın kendine özgü bir anlatım dünyası olduğunu gösterir.
+        </p>
+    </div>
+</section>
+
+<style>
+.masal-analizi {
+    background: #10271F;
+    color: #F3E8D0;
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.analiz-baslik span {
+    color: #D9B76E;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.analiz-baslik h2 {
+    color: #D9B76E;
+    font-family: Georgia, serif;
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.analiz-baslik p {
+    max-width: 600px;
+    margin: 0 auto 40px;
+    line-height: 1.7;
+}
+
+.analiz-kartlari {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.analiz-kart {
+    background: #1C382D;
+    border: 1px solid #9C9526;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.analiz-kart h3,
+.analiz-sonuc h3 {
+    color: #D9B76E;
+    font-family: Georgia, serif;
+}
+
+.analiz-kart p {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.analiz-kart img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 7px;
+    margin-top: 15px;
+}
+
+.analiz-sonuc {
+    max-width: 750px;
+    margin: 45px auto 0;
+    padding: 25px;
+    border-top: 1px solid #9C9526;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    .masal-analizi {
+        padding: 45px 5%;
+    }
+
+    .analiz-baslik h2 {
+        font-size: 27px;
+    }
+}
+</style>
+
+<section id="orman-havasi">
+    <div class="hava-baslik">
+        <span>ORMANIN GÜNLÜK KEŞFİ</span>
+        <h2>Ormanın Havası</h2>
+        <p>Bir şehir seç ve o şehrin bugünkü havasını keşfet.</p>
+    </div>
+
+    <div class="hava-arama">
+        <input type="text" id="sehirAdi" placeholder="Şehir adı yaz...">
+        <button onclick="havaDurumunuGetir()">Havayı Keşfet</button>
+    </div>
+
+    <div id="havaSonuc">
+        <p>🌿 Ormanın havasını keşfetmek için bir şehir yaz.</p>
+    </div>
+</section>
+
+<style>
+#orman-havasi {
+    background: #10271F;
+    color: #F3E8D0;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+#orman-havasi .hava-baslik span {
+    color: #D9B76E;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+#orman-havasi h2 {
+    color: #D9B76E;
+    font-family: Georgia, serif;
+    font-size: 34px;
+}
+
+#orman-havasi .hava-arama {
+    margin: 30px auto;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+#orman-havasi input {
+    padding: 13px;
+    border: 1px solid #D9B76E;
+    border-radius: 6px;
+    background: #1C382D;
+    color: #F3E8D0;
+}
+
+#orman-havasi button {
+    padding: 13px 20px;
+    background: #D9B76E;
+    color: #10271F;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#havaSonuc {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 25px;
+    background: #1C382D;
+    border: 1px solid #9C9526;
+    border-radius: 12px;
+    line-height: 1.8;
+}
+</style>
+
+<script>
+async function havaDurumunuGetir() {
+    const sehir = document.getElementById("sehirAdi").value.trim();
+    const sonuc = document.getElementById("havaSonuc");
+
+    if (!sehir) {
+        sonuc.innerHTML = "Lütfen bir şehir adı yaz.";
+        return;
+    }
+
+    sonuc.innerHTML = "🌿 Ormanın havası araştırılıyor...";
+
+    try {
+        const konumUrl =
+            "https://geocoding-api.open-meteo.com/v1/search?name=" +
+            encodeURIComponent(sehir) +
+            "&count=1&language=tr&format=json";
+
+        const konumCevap = await fetch(konumUrl);
+        const konumVerisi = await konumCevap.json();
+
+        if (!konumVerisi.results || konumVerisi.results.length === 0) {
+            sonuc.innerHTML = "Bu şehir bulunamadı. Tekrar deneyebilirsin.";
+            return;
+        }
+
+        const konum = konumVerisi.results[0];
+
+        const havaUrl =
+            `https://api.open-meteo.com/v1/forecast?latitude=${konum.latitude}&longitude=${konum.longitude}&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m&timezone=auto`;
+
+        const havaCevap = await fetch(havaUrl);
+        const havaVerisi = await havaCevap.json();
+        const hava = havaVerisi.current;
+
+        const kodlar = {
+            0: "☀️ Açık",
+            1: "🌤️ Çoğunlukla açık",
+            2: "⛅ Parçalı bulutlu",
+            3: "☁️ Bulutlu",
+            45: "🌫️ Sisli",
+            48: "🌫️ Sisli",
+            51: "🌦️ Hafif çisenti",
+            53: "🌦️ Çisenti",
+            55: "🌧️ Yoğun çisenti",
+            61: "🌧️ Hafif yağmur",
+            63: "🌧️ Yağmurlu",
+            65: "🌧️ Kuvvetli yağmur",
+            71: "❄️ Hafif kar",
+            73: "❄️ Karlı",
+            75: "❄️ Yoğun kar",
+            80: "🌧️ Sağanak",
+            81: "🌧️ Sağanak yağış",
+            82: "⛈️ Kuvvetli sağanak",
+            95: "⛈️ Gök gürültülü fırtına"
+        };
+
+        sonuc.innerHTML = `
+            <h3>🌳 ${konum.name}</h3>
+            <h2>${hava.temperature_2m} °C</h2>
+            <p>${kodlar[hava.weather_code] || "Hava durumu bilgisi"}</p>
+            <p>Hissedilen: ${hava.apparent_temperature} °C</p>
+            <p>Nem: %${hava.relative_humidity_2m}</p>
+            <p>Rüzgar: ${hava.wind_speed_10m} km/sa</p>
+        `;
+
+    } catch (hata) {
+        sonuc.innerHTML = "Hava durumu alınamadı. İnternet bağlantını kontrol et.";
+    }
+}
+</script>
+
 </body>
 </html>
