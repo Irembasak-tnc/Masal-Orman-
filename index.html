@@ -1038,6 +1038,29 @@ function masalKapat8() {
 </section>
 
 <style>
+    #gorselPenceresi {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+}
+
+#gorselPenceresi img {
+    max-width: 90%;
+    max-height: 90%;
+}
+
+.gorsel-kapat {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
 .masal-analizi {
     background: #10271F;
     color: #F3E8D0;
@@ -1265,6 +1288,11 @@ async function havaDurumunuGetir() {
     }
 }
 </script>
-
+    
+<div id="gorselPenceresi" onclick="gorselKapat()">
+    <span class="gorsel-kapat">&times;</span>
+    <img id="buyukGorsel" alt="Büyütülmüş grafik">
+</div>
+    
 </body>
 </html>
