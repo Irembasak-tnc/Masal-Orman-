@@ -401,16 +401,7 @@ body > *:not(.arkaplan-isiklari) {
 }
     </style>
 </head>
-<script>
-function gorselBuyut(gorsel) {
-    document.getElementById("buyukGorsel").src = gorsel.src;
-    document.getElementById("gorselPenceresi").style.display = "flex";
-}
 
-function gorselKapat() {
-    document.getElementById("gorselPenceresi").style.display = "none";
-}
-</script>
 <body>
     <div class="arkaplan-isiklari">
     <span class="isik" style="left: 10%; top: 20%; animation-delay: 0s;"></span>
@@ -1297,7 +1288,16 @@ async function havaDurumunuGetir() {
     }
 }
 </script>
-    
+  <script>
+function gorselBuyut(gorsel) {
+    document.getElementById("buyukGorsel").src = gorsel.src;
+    document.getElementById("gorselPenceresi").style.display = "flex";
+}
+
+function gorselKapat() {
+    document.getElementById("gorselPenceresi").style.display = "none";
+}
+</script>  
 <div id="gorselPenceresi" onclick="gorselKapat()">
     <span class="gorsel-kapat">&times;</span>
     <img id="buyukGorsel" alt="Büyütülmüş grafik">
